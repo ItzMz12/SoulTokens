@@ -2,19 +2,24 @@
 
 Built plugin jar for Paper 26.3 (Java 25).
 
-## Download
+## Direct download
 
-Get `SoulTokens.jar` from the Releases page.
+https://soultokens-download-a0eg52.freebuff.site/SoulTokens.jar
+
+Release notes: https://github.com/ItzMz12/SoulTokens/releases/tag/v1.0.0
+
+File size: 14,212,301 bytes
+SHA-256: `9bcda9e35f60fddeb45e53001e55f6a2dd975b03b98c66634c23277ca8accbfa`
 
 ## Install
 
 1. Put `SoulTokens.jar` in your server `plugins/` folder.
 2. Start Paper 26.3. The plugin creates `plugins/SoulTokens/` with `config.yml`, `messages.yml` and `soultokens.db`.
-3. Run `/soul` in game (needs permission `soultokens.use`, on by default).
+3. Run `/soul` in game (permission `soultokens.use`, on by default).
 
 ## What is inside the jar
 
-- Build made with Java 25 against `paper-api 26.3.build.260-stable`.
+- Built with Java 25 against `paper-api 26.3.build.260-stable`.
 - SQLite driver bundled inside the jar, so no extra files are needed.
 - `plugin.yml` version `1.0.0`, `api-version 26.3`.
 
